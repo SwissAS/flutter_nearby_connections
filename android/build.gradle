@@ -28,12 +28,23 @@ android {
     compileSdkVersion 34
     buildToolsVersion "34.0.0"
     namespace 'com.swissas.flutter_nearby_connections'
+
+	compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = "1.8"
+    }
+
     sourceSets {
         main.java.srcDirs += 'src/main/kotlin'
     }
     defaultConfig {
         minSdkVersion 16
     }
+    
     lintOptions {
         disable 'InvalidPackage'
     }
